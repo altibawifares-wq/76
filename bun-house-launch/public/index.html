@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7ead8">
+  <meta name="description" content="BUN HOUSE — برجر طازج، نكهات جريئة، وطلب سهل في الكويت.">
+  <title>BUN HOUSE | برجر يضبط مزاجك</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse-dot"></span> طازج من المطبخ إلى بابك <span class="announce-sep">✳</span> توصيل داخل الكويت</div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="BUN HOUSE الرئيسية"><span class="brand-mark">B</span><span>BUN<span class="brand-dot">.</span>HOUSE<small>GOOD FOOD. GOOD MOOD.</small></span></a>
+      <button class="mobile-menu-btn icon-btn" id="mobileMenuBtn" aria-label="فتح القائمة">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#menu">القائمة</a><a href="#story">قصتنا</a><a href="#track">تتبع طلبك</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-plain" id="accountBtn">دخول / حسابي</button>
+        <button class="btn btn-dark cart-open">السلة <span class="cart-count" id="cartCount">0</span><span aria-hidden="true">＋</span></button>
+        <button class="btn btn-admin hidden" id="adminBtn">لوحة الإدارة</button>
+      </div>
+    </div>
+    <div class="mobile-nav hidden" id="mobileNav"><a href="#menu">القائمة</a><a href="#story">قصتنا</a><a href="#track">تتبع طلبك</a></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shape shape-one"></div><div class="hero-shape shape-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="kicker"><span>✳</span> برجر بمزاج مختلف</div>
+          <h1>خلّ الطعم<br> <em>يتكلم.</em></h1>
+          <p>خبز طري، لحم مشوي، وصوصات تسوي فرق. كل طلب نجهزه على مزاجك وبمكونات نحب ناكلها قبل لا نقدمها لك.</p>
+          <div class="hero-actions"><a class="btn btn-red btn-xl" href="#menu">اطلب وجبتك <span>←</span></a><a class="text-link" href="#story">اكتشف BUN HOUSE <span>↙</span></a></div>
+          <div class="hero-proof"><div class="avatars"><span>🍔</span><span>🍟</span><span>🥤</span></div><div><b>كل قضمة لها سالفة</b><small>طازج • مشوي • معمول بحب</small></div></div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="hero-photo-wrap"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=90" alt="برجر دبل شهي" class="hero-photo"><div class="photo-overlay"></div></div>
+          <div class="hero-sticker sticker-top">BIG<br><b>FLAVOUR</b></div><div class="hero-sticker sticker-bottom"><span>✳</span> MADE FRESH<br>JUST FOR YOU</div>
+          <div class="floating-chip">من أول قضمة<br><b>بتعرف الفرق!</b></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><div class="container hero-bottom-inner"><span>SMASHED FRESH</span><i>✳</i><span>LOADED WITH FLAVOUR</span><i>✳</i><span>ALWAYS GOOD MOOD</span></div></div>
+    </section>
+
+    <section class="ticker" aria-label="شريط العبارات"><div class="ticker-track"><span>BURGER YOUR WAY</span><b>✳</b><span>FRESH OFF THE GRILL</span><b>✳</b><span>GOOD FOOD GOOD MOOD</span><b>✳</b><span>BURGER YOUR WAY</span><b>✳</b><span>FRESH OFF THE GRILL</span><b>✳</b><span>GOOD FOOD GOOD MOOD</span><b>✳</b></div></section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow">YOUR NEXT FAVOURITE</div><h2>القائمة <em>تفتح النفس.</em></h2><p>اختار اللي على بالك، والباقي علينا.</p></div><div class="menu-note">طازج عند الطلب <span>✳</span></div></div>
+        <div class="category-row" id="categoryRow" aria-label="تصنيفات الطعام"></div>
+        <div class="product-grid" id="productGrid"><div class="loading-card">نجهز لك القائمة...</div></div>
+      </div>
+    </section>
+
+    <section class="promo-section"><div class="container promo-card"><div class="promo-copy"><div class="eyebrow light">SHARE THE GOOD STUFF</div><h2>اللمة تحلى<br>مع وجبة <em>تجمعكم.</em></h2><p>اطلب أكثر من صنف وخل الكل يختار مفضله.</p><a href="#menu" class="btn btn-cream">شوف الوجبات <span>←</span></a></div><div class="promo-art"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=950&q=85" alt="وجبة برجر" loading="lazy"><span class="promo-burst">GOOD<br>VIBES<br>ONLY</span></div></div></section>
+
+    <section class="section story-section" id="story"><div class="container story-grid"><div class="story-visual"><div class="story-img img-a"><img src="https://images.unsplash.com/photo-1550317138-10000687a72b?auto=format&fit=crop&w=850&q=85" alt="مكونات البرجر" loading="lazy"></div><div class="story-img img-b"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=650&q=85" alt="بطاطا مقرمشة" loading="lazy"></div><div class="story-seal">BUN<br>HOUSE<br><span>EST. 2026</span></div></div><div class="story-copy"><div class="eyebrow">NOT JUST A BURGER</div><h2>مو سالفة برجر وبس.<br><em>سالفة مزاج.</em></h2><p>نؤمن إن الوجبة الحلوة تبدأ من التفاصيل: اختيار المكونات، حرارة الشواية، توازن الصوص، وحتى آخر لقمة. BUN HOUSE مكان يجمع النكهة والوناسة في طلب واحد.</p><div class="story-points"><div><b>01</b><span>مكونات مختارة بعناية</span></div><div><b>02</b><span>تحضير طازج عند الطلب</span></div><div><b>03</b><span>تجربة سهلة من البداية للنهاية</span></div></div></div></div></section>
+
+    <section class="track-section" id="track"><div class="container track-inner"><div><div class="eyebrow light">WHERE'S THE GOOD STUFF?</div><h2>طلبك وين وصل؟</h2><p>اكتب رقم التتبع الموجود في تأكيد الطلب، وتابع حالة التوصيل وموقع السائق عند تحديثه.</p></div><form id="trackForm" class="track-form"><label for="trackToken">رقم التتبع</label><div><input id="trackToken" placeholder="الصق رقم التتبع هنا" autocomplete="off" required><button class="btn btn-cream" type="submit">تتبع الطلب ←</button></div></form></div></div></section>
+
+    <section class="closing-cta"><div class="container closing-inner"><span class="closing-star">✳</span><div><div class="eyebrow">READY WHEN YOU ARE</div><h2>الجوع له حل.</h2></div><a href="#menu" class="btn btn-red btn-xl">اطلب الحين <span>←</span></a></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-top"><a class="brand brand-footer" href="#home"><span class="brand-mark">B</span><span>BUN<span class="brand-dot">.</span>HOUSE<small>GOOD FOOD. GOOD MOOD.</small></span></a><div class="footer-links"><a href="#menu">القائمة</a><a href="#story">قصتنا</a><a href="#track">تتبع الطلب</a></div><div class="footer-social">Kuwait <span>✳</span> Made for burger lovers</div></div><div class="container footer-bottom"><span>© <span id="year"></span> BUN HOUSE. جميع الحقوق محفوظة.</span><span>تجربة الطلب الإلكترونية</span></div></footer>
+
+  <div class="backdrop" id="backdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة المشتريات"><div class="drawer-head"><div><span class="eyebrow">YOUR ORDER</span><h2>سلتك <em>الحلوة</em></h2></div><button class="close-btn" data-close="cart">×</button></div><div class="cart-list" id="cartList"></div><div class="cart-bottom"><div class="coupon-row"><input id="couponInput" placeholder="كود الخصم FRIEND10"><button id="couponBtn" class="btn btn-plain">تطبيق</button></div><div class="cart-total"><span>الإجمالي</span><b id="cartTotal">0.000 د.ك</b></div><button class="btn btn-red btn-block" id="checkoutBtn">كمل طلبك <span>←</span></button><small>الدفع عند الاستلام حالياً. لا يتم تحصيل مبالغ إلكترونية في هذه النسخة.</small></div></aside>
+
+  <div class="modal" id="modal"><div class="modal-card" id="modalCard" role="dialog" aria-modal="true"><button class="close-btn modal-close" data-close="modal">×</button><div id="modalContent"></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>
